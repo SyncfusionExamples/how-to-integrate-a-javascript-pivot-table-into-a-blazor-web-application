@@ -1,10 +1,10 @@
-﻿using Microsoft.AspNetCore.Components;
+using Microsoft.AspNetCore.Components;
 using Microsoft.JSInterop;
 using System.Text.Json;
 
-namespace BlazorApp1.Pages
+namespace BlazorApp1.Components.Pages
 {
-    public partial class Index
+    public partial class Home
     {
         // Inject the IJSRuntime service that allows invoking JavaScript method
         [Inject]

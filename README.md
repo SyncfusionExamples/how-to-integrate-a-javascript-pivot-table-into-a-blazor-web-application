@@ -1,7 +1,7 @@
 # 🎯 JavaScript Pivot Table Integration with Blazor Web Application
 
 [![License](https://img.shields.io/badge/license-SEE%20LICENSE-blue.svg)](https://www.syncfusion.com/content/downloads/syncfusion_license.pdf)
-[![.NET](https://img.shields.io/badge/.NET-7.0-512BD4.svg)](https://dotnet.microsoft.com/)
+[![.NET](https://img.shields.io/badge/.NET-10.0-512BD4.svg)](https://dotnet.microsoft.com/)
 [![Blazor](https://img.shields.io/badge/Blazor-Server--side-purple.svg)](https://blazor.net/)
 [![Status](https://img.shields.io/badge/status-stable-brightgreen.svg)](#)
 
@@ -24,17 +24,17 @@ A production-ready quick-start guide demonstrating seamless JavaScript Pivot Tab
 
 | Component | Version | Purpose |
 |-----------|---------|---------|
-| **.NET Framework** | 7.0+ | Server-side runtime environment |
+| **.NET Framework** | 10.0+ | Server-side runtime environment |
 | **Blazor** | Server-side | Interactive web UI framework |
-| **C#** | 11+ | Backend business logic |
+| **C#** | 14+ | Backend business logic |
 | **JavaScript** | ES6+ | Client-side Pivot Table functionality |
-| **Razor** | .NET 7 | Server-side templating engine |
+| **Razor** | .NET 10 | Server-side templating engine |
 | **Bootstrap** | 5+ | Responsive CSS framework |
 
 ## 📦 Prerequisites
 
 Before running this application, ensure you have:
-- **.NET 7.0 SDK** or higher ([Download](https://dotnet.microsoft.com/download))
+- **.NET 10.0 SDK** or higher ([Download](https://dotnet.microsoft.com/download))
 - **Modern web browser**: Chrome, Firefox, Edge, or Safari (latest versions)
 - **Code editor**: Visual Studio 2022, VS Code, or JetBrains Rider
 - **Basic knowledge**: C# fundamentals, Razor syntax, JavaScript ES6+
@@ -68,30 +68,24 @@ Navigate to the Pivot Table page in the application menu to see the integrated J
 
 ```
 BlazorApp/
-├── Pages/                          # Razor pages and components
-│   ├── Index.razor                # Home page
-│   ├── Counter.razor              # Sample counter component
-│   ├── FetchData.razor            # Pivot table integration page
-│   ├── Index.razor.cs             # Code-behind for FetchData
-│   ├── _Host.cshtml               # Host page
-│   └── Error.cshtml               # Error handling page
-│
-├── Shared/                         # Layout components
-│   ├── MainLayout.razor           # Main application layout
-│   ├── NavMenu.razor              # Navigation menu
-│   └── MainLayout.razor.css       # Layout styles
-│
-├── Data/                           # Data models and services
-│   ├── WeatherForecast.cs         # Data model
-│   └── WeatherForecastService.cs  # Backend data provider
+├── Components/
+│   ├── App.razor                  # Root HTML document (head/body, scripts)
+│   ├── Routes.razor               # Router
+│   ├── _Imports.razor             # Global imports
+│   ├── Layout/
+│   │   └── MainLayout.razor       # Main application layout
+│   └── Pages/
+│       ├── Home.razor             # Pivot table host element
+│       ├── Home.razor.cs          # Code-behind (JS interop + data)
+│       ├── Error.razor            # Error page
+│       └── NotFound.razor         # Not found page
 │
 ├── wwwroot/                        # Static files
-│   ├── css/                       # Stylesheets
-│   │   └── site.css              # Application styles
-│   └── scripts/                   # JavaScript
-│       └── pivotview.js          # Pivot Table component script
+│   ├── app.css                    # Application styles
+│   ├── lib/bootstrap/             # Bootstrap
+│   └── scripts/
+│       └── pivotview.js           # Pivot Table component script
 │
-├── App.razor                       # Root component
 ├── _Imports.razor                 # Global imports
 ├── Program.cs                      # Application startup configuration
 ├── appsettings.json               # Environment configuration
@@ -166,16 +160,14 @@ else
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services
-builder.Services.AddRazorPages();
-builder.Services.AddServerSideBlazor();
-builder.Services.AddScoped<WeatherForecastService>();
+builder.Services.AddRazorComponents().AddInteractiveServerComponents();
+builder.Services.AddSyncfusionBlazor();
 
 var app = builder.Build();
 
-app.UseStaticFiles();
-app.UseRouting();
-app.MapBlazorHub();
-app.MapFallbackToPage("/_Host");
+app.UseAntiforgery();
+app.MapStaticAssets();
+app.MapRazorComponents<App>().AddInteractiveServerRenderMode();
 app.Run();
 ```
 
@@ -196,7 +188,7 @@ app.Run();
 
 ### Verify Installation
 ```bash
-dotnet --version          # Check .NET version (should be 7.0+)
+dotnet --version          # Check .NET version (should be 10.0+)
 cd BlazorApp
 dotnet run               # Launch application
 ```
@@ -213,7 +205,7 @@ Open browser and navigate to the printed URL to verify Pivot Table loads correct
 ## ❓ Troubleshooting & FAQ
 
 **Q: "The type or namespace name 'Blazor' cannot be found"**
-- Solution: Ensure .NET 7.0+ is installed and project targets correct framework
+- Solution: Ensure .NET 10.0+ is installed and project targets correct framework
 - Run: `dotnet --version`
 
 **Q: JavaScript Pivot Table component not displaying**
