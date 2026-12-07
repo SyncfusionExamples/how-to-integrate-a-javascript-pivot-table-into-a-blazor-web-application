@@ -1,104 +1,100 @@
 # 🎯 JavaScript Pivot Table Integration with Blazor Web Application
 
 [![License](https://img.shields.io/badge/license-SEE%20LICENSE-blue.svg)](https://www.syncfusion.com/content/downloads/syncfusion_license.pdf)
-[![.NET](https://img.shields.io/badge/.NET-7.0-512BD4.svg)](https://dotnet.microsoft.com/)
+[![.NET](https://img.shields.io/badge/.NET-10.0-512BD4.svg)](https://dotnet.microsoft.com/)
 [![Blazor](https://img.shields.io/badge/Blazor-Server--side-purple.svg)](https://blazor.net/)
 [![Status](https://img.shields.io/badge/status-stable-brightgreen.svg)](#)
 
 **Seamless JavaScript Pivot Table integration for Blazor server applications** — Build interactive data analysis dashboards by combining Blazor's robust server-side rendering with a powerful JavaScript Pivot Table component, complete with real-time data aggregation and Excel export capabilities.
 
-## 📋 Repository Description
+## 📋 Repository description
 A production-ready quick-start guide demonstrating seamless JavaScript Pivot Table component integration within a Blazor server-side web application. This repository showcases best practices for JavaScript interoperability, enabling developers to create interactive data visualization and analysis dashboards with minimal configuration.
 
-## ✨ Key Features
+## ✨ Features
 
-- ✅ **JavaScript Pivot Table Integration**: Embed powerful Pivot Table functionality into Blazor applications
-- ✅ **Server-Side Data Handling**: Robust ASP.NET Core backend for secure data processing
-- ✅ **Interactive Data Visualization**: Real-time pivot operations and dynamic data aggregation
-- ✅ **JavaScript Interoperability**: Seamless C# ↔ JavaScript communication patterns
-- ✅ **Sample Weather Data**: Pre-configured demo data for rapid prototyping
-- ✅ **Responsive Bootstrap Design**: Mobile-friendly UI with modern styling
-- ✅ **Export-Ready Architecture**: Compatible with Excel and CSV export mechanisms
+- ✅ **JavaScript Pivot Table integration**: Embed powerful Pivot Table functionality into Blazor applications
+- ✅ **Server-side data handling**: Robust ASP.NET Core backend for secure data processing
+- ✅ **Interactive data visualization**: Real-time pivot operations and dynamic data aggregation
+- ✅ **JavaScript interoperability**: Seamless C# ↔ JavaScript communication patterns
+- ✅ **Sample weather data**: Pre-configured demo data for rapid prototyping
+- ✅ **Responsive nootstrap design**: Mobile-friendly UI with modern styling
+- ✅ **Export-ready architecture**: Compatible with Excel and CSV export mechanisms
 
-## 🛠 Technology Stack
+## 🛠 Technology stack
 
 | Component | Version | Purpose |
 |-----------|---------|---------|
-| **.NET Framework** | 7.0+ | Server-side runtime environment |
+| **.NET Framework** | 10.0+ | Server-side runtime environment |
 | **Blazor** | Server-side | Interactive web UI framework |
-| **C#** | 11+ | Backend business logic |
+| **C#** | 14+ | Backend business logic |
 | **JavaScript** | ES6+ | Client-side Pivot Table functionality |
-| **Razor** | .NET 7 | Server-side templating engine |
+| **Razor** | .NET 10 | Server-side templating engine |
 | **Bootstrap** | 5+ | Responsive CSS framework |
 
 ## 📦 Prerequisites
 
-Before running this application, ensure you have:
-- **.NET 7.0 SDK** or higher ([Download](https://dotnet.microsoft.com/download))
-- **Modern web browser**: Chrome, Firefox, Edge, or Safari (latest versions)
-- **Code editor**: Visual Studio 2022, VS Code, or JetBrains Rider
-- **Basic knowledge**: C# fundamentals, Razor syntax, JavaScript ES6+
-- **Git**: For cloning and version control
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## 🚀 Quick Start
+## How to run the project
 
-### Step 1: Clone Repository
-```bash
-git clone https://github.com/SyncfusionExamples/how-to-integrate-a-javaScript-pivot-table-into-a-blazor-web-application.git
-cd how-to-integrate-a-javaScript-pivot-table-into-a-blazor-web-application/BlazorApp
-```
+**Visual Studio 2026**:
 
-### Step 2: Restore & Build
+* Checkout this project to a location in your disk.
+* Open the project (`BlazorApp1.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
+
+**Visual Studio Code**:
+
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `BlazorApp1.csproj` file is located.
+* Restore the project dependencies:
+
 ```bash
 dotnet restore
-dotnet build
 ```
 
-### Step 3: Run Application
+* Run the application:
+
 ```bash
 dotnet run
 ```
 
-The application will launch at `https://localhost:7000` (or `http://localhost:5000` depending on your configuration).
+Open the URL displayed in the terminal after the application starts.
 
-### Step 4: View Pivot Table
-Navigate to the Pivot Table page in the application menu to see the integrated JavaScript component with live weather forecast data.
+* Navigate to the Pivot Table page in the application menu to see the integrated JavaScript component with live weather forecast data.
 
-## 🗂 Project Structure
+## 🗂 Project structure
 
 ```
-BlazorApp/
-├── Pages/                          # Razor pages and components
-│   ├── Index.razor                # Home page
-│   ├── Counter.razor              # Sample counter component
-│   ├── FetchData.razor            # Pivot table integration page
-│   ├── Index.razor.cs             # Code-behind for FetchData
-│   ├── _Host.cshtml               # Host page
-│   └── Error.cshtml               # Error handling page
-│
-├── Shared/                         # Layout components
-│   ├── MainLayout.razor           # Main application layout
-│   ├── NavMenu.razor              # Navigation menu
-│   └── MainLayout.razor.css       # Layout styles
-│
-├── Data/                           # Data models and services
-│   ├── WeatherForecast.cs         # Data model
-│   └── WeatherForecastService.cs  # Backend data provider
+./
+├── Components/
+│   ├── App.razor                  # Root HTML document (head/body, scripts)
+│   ├── Routes.razor               # Router
+│   ├── _Imports.razor             # Global imports
+│   ├── Layout/
+│   │   └── MainLayout.razor       # Main application layout
+│   └── Pages/
+│       ├── Home.razor             # Pivot table host element
+│       ├── Home.razor.cs          # Code-behind (JS interop + data)
+│       ├── Error.razor            # Error page
+│       └── NotFound.razor         # Not found page
 │
 ├── wwwroot/                        # Static files
-│   ├── css/                       # Stylesheets
-│   │   └── site.css              # Application styles
-│   └── scripts/                   # JavaScript
-│       └── pivotview.js          # Pivot Table component script
+│   ├── app.css                    # Application styles
+│   ├── lib/bootstrap/             # Bootstrap
+│   └── scripts/
+│       └── pivotview.js           # Pivot Table component script
 │
-├── App.razor                       # Root component
-├── _Imports.razor                 # Global imports
 ├── Program.cs                      # Application startup configuration
 ├── appsettings.json               # Environment configuration
 └── BlazorApp1.csproj             # Project file with dependencies
 ```
 
-## 🧠 Architecture Overview
+## 🧠 Architecture overview
 
 ### Data Flow Architecture
 ```
@@ -166,16 +162,14 @@ else
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services
-builder.Services.AddRazorPages();
-builder.Services.AddServerSideBlazor();
-builder.Services.AddScoped<WeatherForecastService>();
+builder.Services.AddRazorComponents().AddInteractiveServerComponents();
+builder.Services.AddSyncfusionBlazor();
 
 var app = builder.Build();
 
-app.UseStaticFiles();
-app.UseRouting();
-app.MapBlazorHub();
-app.MapFallbackToPage("/_Host");
+app.UseAntiforgery();
+app.MapStaticAssets();
+app.MapRazorComponents<App>().AddInteractiveServerRenderMode();
 app.Run();
 ```
 
@@ -196,8 +190,7 @@ app.Run();
 
 ### Verify Installation
 ```bash
-dotnet --version          # Check .NET version (should be 7.0+)
-cd BlazorApp
+dotnet --version          # Check .NET version (should be 10.0+)
 dotnet run               # Launch application
 ```
 
@@ -213,7 +206,7 @@ Open browser and navigate to the printed URL to verify Pivot Table loads correct
 ## ❓ Troubleshooting & FAQ
 
 **Q: "The type or namespace name 'Blazor' cannot be found"**
-- Solution: Ensure .NET 7.0+ is installed and project targets correct framework
+- Solution: Ensure .NET 10.0+ is installed and project targets correct framework
 - Run: `dotnet --version`
 
 **Q: JavaScript Pivot Table component not displaying**
