@@ -188,7 +188,6 @@ app.Run();
 ### Verify Installation
 ```bash
 dotnet --version          # Check .NET version (should be 10.0+)
-cd BlazorApp
 dotnet run               # Launch application
 ```
 
