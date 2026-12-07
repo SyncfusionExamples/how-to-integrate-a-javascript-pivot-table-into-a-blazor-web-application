@@ -10,7 +10,7 @@
 ## 📋 Repository description
 A production-ready quick-start guide demonstrating seamless JavaScript Pivot Table component integration within a Blazor server-side web application. This repository showcases best practices for JavaScript interoperability, enabling developers to create interactive data visualization and analysis dashboards with minimal configuration.
 
-## ✨ Key features
+## ✨ Features
 
 - ✅ **JavaScript Pivot Table integration**: Embed powerful Pivot Table functionality into Blazor applications
 - ✅ **Server-side data handling**: Robust ASP.NET Core backend for secure data processing
