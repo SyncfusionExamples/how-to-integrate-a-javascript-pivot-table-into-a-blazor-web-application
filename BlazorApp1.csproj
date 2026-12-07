@@ -7,8 +7,8 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Syncfusion.Blazor.PivotTable" Version="35.2.12" />
-    <PackageReference Include="Syncfusion.Blazor.Themes" Version="35.2.12" />
+    <PackageReference Include="Syncfusion.Blazor.PivotTable" Version="35.2.15" />
+    <PackageReference Include="Syncfusion.Blazor.Themes" Version="35.2.15" />
   </ItemGroup>
 
 </Project>

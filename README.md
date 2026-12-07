@@ -7,20 +7,20 @@
 
 **Seamless JavaScript Pivot Table integration for Blazor server applications** — Build interactive data analysis dashboards by combining Blazor's robust server-side rendering with a powerful JavaScript Pivot Table component, complete with real-time data aggregation and Excel export capabilities.
 
-## 📋 Repository Description
+## 📋 Repository description
 A production-ready quick-start guide demonstrating seamless JavaScript Pivot Table component integration within a Blazor server-side web application. This repository showcases best practices for JavaScript interoperability, enabling developers to create interactive data visualization and analysis dashboards with minimal configuration.
 
-## ✨ Key Features
+## ✨ Key features
 
-- ✅ **JavaScript Pivot Table Integration**: Embed powerful Pivot Table functionality into Blazor applications
-- ✅ **Server-Side Data Handling**: Robust ASP.NET Core backend for secure data processing
-- ✅ **Interactive Data Visualization**: Real-time pivot operations and dynamic data aggregation
-- ✅ **JavaScript Interoperability**: Seamless C# ↔ JavaScript communication patterns
-- ✅ **Sample Weather Data**: Pre-configured demo data for rapid prototyping
-- ✅ **Responsive Bootstrap Design**: Mobile-friendly UI with modern styling
-- ✅ **Export-Ready Architecture**: Compatible with Excel and CSV export mechanisms
+- ✅ **JavaScript Pivot Table integration**: Embed powerful Pivot Table functionality into Blazor applications
+- ✅ **Server-side data handling**: Robust ASP.NET Core backend for secure data processing
+- ✅ **Interactive data visualization**: Real-time pivot operations and dynamic data aggregation
+- ✅ **JavaScript interoperability**: Seamless C# ↔ JavaScript communication patterns
+- ✅ **Sample weather data**: Pre-configured demo data for rapid prototyping
+- ✅ **Responsive nootstrap design**: Mobile-friendly UI with modern styling
+- ✅ **Export-ready architecture**: Compatible with Excel and CSV export mechanisms
 
-## 🛠 Technology Stack
+## 🛠 Technology stack
 
 | Component | Version | Purpose |
 |-----------|---------|---------|
@@ -33,38 +33,41 @@ A production-ready quick-start guide demonstrating seamless JavaScript Pivot Tab
 
 ## 📦 Prerequisites
 
-Before running this application, ensure you have:
-- **.NET 10.0 SDK** or higher ([Download](https://dotnet.microsoft.com/download))
-- **Modern web browser**: Chrome, Firefox, Edge, or Safari (latest versions)
-- **Code editor**: Visual Studio 2022, VS Code, or JetBrains Rider
-- **Basic knowledge**: C# fundamentals, Razor syntax, JavaScript ES6+
-- **Git**: For cloning and version control
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## 🚀 Quick Start
+## How to run the project
 
-### Step 1: Clone Repository
-```bash
-git clone https://github.com/SyncfusionExamples/how-to-integrate-a-javaScript-pivot-table-into-a-blazor-web-application.git
-cd how-to-integrate-a-javaScript-pivot-table-into-a-blazor-web-application/BlazorApp
-```
+**Visual Studio 2026**:
 
-### Step 2: Restore & Build
+* Checkout this project to a location in your disk.
+* Open the project (`BlazorApp1.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
+
+**Visual Studio Code**:
+
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `BlazorApp1.csproj` file is located.
+* Restore the project dependencies:
+
 ```bash
 dotnet restore
-dotnet build
 ```
 
-### Step 3: Run Application
+* Run the application:
+
 ```bash
 dotnet run
 ```
 
-The application will launch at `https://localhost:7000` (or `http://localhost:5000` depending on your configuration).
+Open the URL displayed in the terminal after the application starts.
 
-### Step 4: View Pivot Table
-Navigate to the Pivot Table page in the application menu to see the integrated JavaScript component with live weather forecast data.
+* Navigate to the Pivot Table page in the application menu to see the integrated JavaScript component with live weather forecast data.
 
-## 🗂 Project Structure
+## 🗂 Project structure
 
 ```
 ./
@@ -91,7 +94,7 @@ Navigate to the Pivot Table page in the application menu to see the integrated J
 └── BlazorApp1.csproj             # Project file with dependencies
 ```
 
-## 🧠 Architecture Overview
+## 🧠 Architecture overview
 
 ### Data Flow Architecture
 ```
