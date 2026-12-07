@@ -86,7 +86,6 @@ BlazorApp/
 │   └── scripts/
 │       └── pivotview.js           # Pivot Table component script
 │
-├── _Imports.razor                 # Global imports
 ├── Program.cs                      # Application startup configuration
 ├── appsettings.json               # Environment configuration
 └── BlazorApp1.csproj             # Project file with dependencies
