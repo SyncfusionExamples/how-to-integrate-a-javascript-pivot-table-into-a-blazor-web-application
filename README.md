@@ -67,7 +67,7 @@ Navigate to the Pivot Table page in the application menu to see the integrated J
 ## 🗂 Project Structure
 
 ```
-BlazorApp/
+./
 ├── Components/
 │   ├── App.razor                  # Root HTML document (head/body, scripts)
 │   ├── Routes.razor               # Router
